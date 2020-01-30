@@ -1,4 +1,4 @@
-# Creating GeoBlacklight Metadata with Python
+# Using Python to Create GeoBlacklight Metadata
 
 
 ### Activities & Discussions
