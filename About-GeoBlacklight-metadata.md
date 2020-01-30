@@ -13,3 +13,8 @@ Geoblacklight is:
 This is a GitHub organization where anyone can share geospatial metadata files. Most of the institutions have shared GeoBlacklight Schema records with the expectation that they can be ingested into other repositories. 
 
 Different institutions organize their OGM repositories in various ways. For example, the BTAA project groups records by collection and names each record by its unique identifier or slug. One of the BTAA collections from OGM, called 02a-01, is included in the workshop folder.
+
+
+## CSVs & Python for GeoBlacklight Metadata
+
+Extracting metadata elements from other repositories or schemas and programmatically converting them to the GeoBlacklight schema can result in messy values. Clean transformations can be especially difficult if you did not create the original metadata. Differences in spelling, punctuation, or capitalization of values such as place names will create similar, yet redundant, facet values, potentially confounding users. An intermediary step with a spreadsheet is a low barrier method that lets us check for errors and perform metadata normalization + augmentation.
