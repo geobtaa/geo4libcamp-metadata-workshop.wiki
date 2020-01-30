@@ -1,4 +1,5 @@
-## Welcome to the Geo4LibCamp Metadata Workshop!
+# Creating GeoBlacklight Metadata with Python
+
 
 ### Activities & Discussions
 * Introduce the GeoBlacklight schema and OpenGeoMetadata
@@ -6,6 +7,7 @@
 * Run simple Python scripts that transform metadata file formats between JSON and CSV
 * Run Python scripts for extracting GeoBlacklight values from a different metadata schema
 * Discuss workflows for harvesting records from open data portals
+
 
 ### Requirements
 * Python 3
