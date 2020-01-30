@@ -12,6 +12,6 @@
 
 3. Your default browser will open a new window - this is the Notebook Dashboard
 
-4. Within the Notebook Daskboard, navigate to your **Desktop** and then the **geo4libcamp-metadata-workshop** folder and open it.
+4. Within the Notebook Dashboard, navigate to your **Desktop** and then the **geo4libcamp-metadata-workshop** folder and open it.
 
 5. Open a spreadsheet editor or have it ready - (ex. open Excel, Numbers, or sign into Google Drive)
