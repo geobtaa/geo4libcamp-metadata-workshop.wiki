@@ -1,6 +1,5 @@
-## Introduction
-* [Home](Home)
-* [Set up](Set-up-your-environment)
+## Introduction(Home)
+* [Set up your environment](Set-up-your-environment)
 
 ## [GeoBlacklight](About-GeoBlacklight-metadata)
 * [Activity 1](Download-GeoBlacklight-JSON-files-from-OpenGeoMetadata-and-convert-them-into-a-CSV-file)
