@@ -1,0 +1,14 @@
+## The GeoBlacklight schema https://github.com/geoblacklight/geoblacklight/wiki/Metadata
+Geoblacklight is: 
+* focused solely on GIS resource discovery 
+* designed to enable searching by text, pre-set facets, and spatially 
+* based on Dublin Core, with custom elements added for spatial values
+* not designed for complete technical documentation, such as a GIS dataset's processing history
+* includes elements for external links, such as downloads, web services, or supplemental metadata
+* records are formatted as JSON files
+* GeoBlacklight metadata is often created by extracting values from a more comprehensive standard, such as ISO, FGDC, or MARC
+
+## OpenGeoMetadata (OGM): https://github.com/OpenGeoMetadata
+This is a GitHub organization where anyone can share geospatial metadata files. Most of the institutions have shared GeoBlacklight Schema records with the expectation that they can be ingested into other repositories. Since each institution may have implemented metadata customizations, you may want to edit OGM files before ingesting them.
+
+Different institutions organize their OGM repositories in various ways. The BTAA project groups records by collection and names each record by its unique identifier or slug. One of the BTAA collections from OGM, called 02a-01, is included in the workshop folder.
