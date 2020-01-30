@@ -10,6 +10,6 @@ Geoblacklight is:
 * It can also be created manually, such as with a spreadsheet
 
 ## OpenGeoMetadata (OGM): https://github.com/OpenGeoMetadata
-This is a GitHub organization where anyone can share geospatial metadata files. Most of the institutions have shared GeoBlacklight Schema records with the expectation that they can be ingested into other repositories. Since each institution may have implemented metadata customizations, you may want to edit OGM files before ingesting them.
+This is a GitHub organization where anyone can share geospatial metadata files. Most of the institutions have shared GeoBlacklight Schema records with the expectation that they can be ingested into other repositories. 
 
-Different institutions organize their OGM repositories in various ways. The BTAA project groups records by collection and names each record by its unique identifier or slug. One of the BTAA collections from OGM, called 02a-01, is included in the workshop folder.
+Different institutions organize their OGM repositories in various ways. For example, the BTAA project groups records by collection and names each record by its unique identifier or slug. One of the BTAA collections from OGM, called 02a-01, is included in the workshop folder.
