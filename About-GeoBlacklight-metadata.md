@@ -7,6 +7,7 @@ Geoblacklight is:
 * includes elements for external links, such as downloads, web services, or supplemental metadata
 * records are formatted as JSON files
 * GeoBlacklight metadata is often created by extracting values from a more comprehensive standard, such as ISO, FGDC, or MARC
+* It can also be created manually, such as with a spreadsheet
 
 ## OpenGeoMetadata (OGM): https://github.com/OpenGeoMetadata
 This is a GitHub organization where anyone can share geospatial metadata files. Most of the institutions have shared GeoBlacklight Schema records with the expectation that they can be ingested into other repositories. Since each institution may have implemented metadata customizations, you may want to edit OGM files before ingesting them.
