@@ -2,7 +2,9 @@
 
 1. Go to the Jupyter Notebook Dashboard
 
-2. Open the folder `02a-01` and open one of the JSON files in the browser. Inspect the GeoBlacklight schema and format of the file.
+2. Open the folder `02a-01`. This is an old version of metadata for a BTAA collection.
+
+3. Open one of the JSON files in the browser. Inspect the GeoBlacklight schema and format of the file
 
 3. Return to the Dashboard, navigate to `json_to_csv.ipynb` and open it
 
@@ -14,4 +16,4 @@
 
 6. Click on **Cell -> Run All** to run the script.
 
-7. Return to the Dashboard and look for the new CSV file. 
+7. Return to the Dashboard and check that a new CSV file exists. 
