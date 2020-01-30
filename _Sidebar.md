@@ -1,4 +1,4 @@
-## Introduction(Home)
+## [Introduction](Home)
 * [Set up your environment](Set-up-your-environment)
 
 ## [GeoBlacklight](About-GeoBlacklight-metadata)
