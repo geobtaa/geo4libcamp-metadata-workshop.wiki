@@ -5,7 +5,7 @@
 #### 1.)  Open the newly created CSV file in a spreadsheet editor
 
 ### Change a field name
-    > Scenario: The name of an element in the BTAA Metadata Profile has since been changed
+    > Scenario: The name of an element in your local metadata profile changed
 
    * Look for the column named `b1g_collection_sm`
 
