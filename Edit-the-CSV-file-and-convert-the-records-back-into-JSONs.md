@@ -1,4 +1,4 @@
-# Activity 2a
+# Activity 2
 
 ## Part 1: Edit the CSV
 
