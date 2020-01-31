@@ -12,3 +12,5 @@ Finding the DCAT endpoint is usually quite easy. Enter the base URL of the porta
 * Items are frequently added and removed - For your geoportal to stay current, you must routinely check for changes to available items from harvested open data portals.
 * Metadata quality - Often items have minimal or messy descriptions, titles, and keywords.  Remediation is needed for the records to be discoverable and user friendly.    
 * Differences in DCAT schemas - ArcGIS Hub sites are relatively standardized, but there are differences across the other platforms.
+
+![](https://github.com/BTAA-Geospatial-Data-Project/geo4libcamp-metadata-workshop/blob/master/images/workflow.png)
