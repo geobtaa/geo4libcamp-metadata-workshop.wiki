@@ -1,17 +1,15 @@
-# Activity 2
+# Activity 2a
 
 1. Open the newly created CSV file in a spreadsheet editor
 
-2. Scan the spreadsheet for gaps or errors
+2. Look for the column named `b1g_collection_sm`
 
-3. (Create issues that need fixing)
+Scenario: The name of this element in the BTAA Metadata Profile has since been changed to `b1g_code_s`. Change the name of the field.
 
-4. Save the spreadsheet back to the folder with the Python Notebooks and files. Add the term “_edited” to the file to differentiate it from the original
+3. Look for records that start with the acronym **PLSS**
 
-5. Return to the Dashboard, navigate to `gblCsv_to_gblJson.ipynb` and open it
+Scenario: Acronyms in titles should be spelled out. Change the titles to begin with the phrase **Public Land Survey System (PLSS)**
 
-6. Go to code cell (#14) and change the csvfile name to the spreadsheet you just edited. (Ex. 02a-01_edited.csv)
+4. Look for records with a value under `dc_creator_sm` of **USGS**
 
-7. Click on **Cell -> Run All** to run the script.
-
-8. Return to the Dashboard and look for the new folder called json. Open one of the JSONs in the Notebook and scan it for content and errors.
+Scenario: This entity is spelled U.S. Geological Survey across the rest of the metadata. Change these values from **USGS** to **U.S. Geological Survey**.
