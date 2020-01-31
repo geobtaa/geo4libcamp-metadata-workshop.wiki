@@ -14,7 +14,7 @@
 ### Spell out an acronym
     > Scenario: Your team decides that acronyms in titles should be spelled out 
 
-   * Look for records that start with the acronym **PLSS**
+   * Look for titles that start with the acronym **PLSS**
 
    * Change the titles to begin with the phrase **Public Land Survey System (PLSS)**
 
