@@ -8,13 +8,6 @@
 * Cells with multiple values are separated by **|** (pipe)
 * Some of the element names start with `b1g_`. This indicates a custom element for the Big Ten project.
 
-### Change a field name
-> Scenario: The name of an element in your local metadata profile is different
-
-   * Look for the column named `b1g_collection_sm`
-
-   * Change the name of the field from `b1g_collection_sm` to `b1g_code_s`
-
 ### Spell out an acronym
 > Scenario: Your team decides that all acronyms in titles should be spelled out 
 
@@ -28,6 +21,9 @@
    * Look for records with a value under `dc_creator_sm` of **USGS**
 
    * Change these values from **USGS** to **U.S. Geological Survey**
+
+### Consider other scenarios
+> At this point, additional edits could be performed, such as fixing a broken link, updating selected values, or adding new fields
 
 #### 2.) Save the file as `02a-01_edited.csv`
 
@@ -43,6 +39,13 @@
 > * it does not include all of the fields in the CSV. These can be manually configured in the dictionaries. 
 > * it provides a default value for the GeoBlacklight Schema version
 > * it inserts the current date and time
+
+### Change a field name
+> Scenario: The name of an element in your local metadata profile is different
+
+   * Find the second cell with the dictionary named `single_dict`
+   * Find the key:value pair for `"b1g_code_s":["b1g_code_s"],`
+   * Change the first term in the pair so that it reads: `"b1g_collection_sm":["b1g_code_s"],`
 
 
 #### 2.  Make sure the filename specified in the 5th code cell matches the name you used for the edited CSV file.
