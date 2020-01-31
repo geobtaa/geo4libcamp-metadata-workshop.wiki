@@ -35,7 +35,7 @@
 
 1.  Return to the Dashboard, navigate to `gblCsv_to_gblJson.ipynb`, and open it
 
-2.  Make sure the filename specified in the 5th code cell matches the name you used for the the CSV file. `(csvfile = open('02a-01_edited.csv', 'r')`
+2.  Make sure the filename specified in the 5th code cell matches the name you used for the the CSV file. `csvfile = open('02a-01_edited.csv', 'r'`
 
 3.  Click on **Cell -> Run All** to run the script.
 
