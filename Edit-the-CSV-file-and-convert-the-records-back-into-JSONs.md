@@ -12,7 +12,7 @@
    * Change the name of the field from `b1g_collection_sm` to `b1g_code_s`
 
 ### Spell out an acronym
-    > Scenario: Your team decides that acronyms in titles should be spelled out 
+    > Scenario: Your team decides that all acronyms in titles should be spelled out 
 
    * Look for titles that start with the acronym **PLSS**
 
