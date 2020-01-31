@@ -6,7 +6,7 @@
 
 * The metadata element names are the column headers
 * Cells with multiple values are separated by **|** (pipe)
-* Some of the element names start with `b1g_`. This indicates a custom element for the B1G project.
+* Some of the element names start with `b1g_`. This indicates a custom element for the Big Ten project.
 
 ### Change a field name
 > Scenario: The name of an element in your local metadata profile is different
