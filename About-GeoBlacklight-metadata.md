@@ -11,9 +11,11 @@
 * records are formatted as JSON files
 * includes elements for external links, such as downloads, web services, or supplemental metadata
 
-## Creating GeoBlacklight Metadata
-* GeoBlacklight metadata is often created by extracting values from a more comprehensive standard, such as ISO, FGDC, or MARC
-* It can also be created manually, such as with a spreadsheet
+## Techniques for creating GeoBlacklight Metadata
+
+* write it manually from scratch with a spreadsheet or metadata editor
+* crosswalk from another discovery schema, such as DCAT or OpenGeoPortal
+* extract values from a more comprehensive standard, such as ISO, FGDC, or MARC
 
 > Extracting metadata elements from other repositories or schemas and programmatically converting them to the GeoBlacklight schema can result in messy values. Clean transformations can be especially difficult if you did not create the original metadata. Differences in spelling, punctuation, or capitalization of values such as place names will create similar, yet redundant, facet values. This workshop introduces the technique of using an intermediary step with a spreadsheet. It was designed to be a low barrier method that lets us check for errors and perform metadata normalization + augmentation.
 
