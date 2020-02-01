@@ -2,7 +2,7 @@
 
 1. Go to the Jupyter Notebook Dashboard and open the folder titled `GBL`
 
-2. Open the folder `02a-01`. This is an old version of metadata for a BTAA collection.
+2. Open the folder `02a-01`. This is an old version of metadata for a Big Ten collection.
 
 3. Open one of the JSON files in the browser. Inspect the GeoBlacklight schema and format of the file
 
