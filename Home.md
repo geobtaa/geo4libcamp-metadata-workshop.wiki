@@ -1,3 +1,5 @@
+short link to this page: **z.umn.edu/geo20**
+
 # Using Python to Create GeoBlacklight Metadata
 
 
