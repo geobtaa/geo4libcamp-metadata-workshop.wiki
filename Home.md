@@ -1,4 +1,6 @@
-short link to this page: **z.umn.edu/geo20**
+_short link to this page:_
+
+`z.umn.edu/geo20`
 
 # Using Python to Create GeoBlacklight Metadata
 
